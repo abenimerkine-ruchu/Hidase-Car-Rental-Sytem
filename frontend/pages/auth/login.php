@@ -107,8 +107,7 @@ page_start('Login');
         <button type="submit" class="btn btn-block">Login</button>
     </form>
     <p class="muted text-center mt-2">
-        No account? <a href="register.php">Sign up</a><br>
-        <span class="small">Admin? <a href="<?php echo e(url('frontend/pages/admin/login.php')); ?>">Go to Admin Login</a></span>
+        No account? <a href="register.php">Sign up</a>
     </p>
 </div>
 <?php page_end(); ?>
