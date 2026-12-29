@@ -1,0 +1,8 @@
+backend/local.php
+uploads/cars/*
+uploads/inspections/*
+uploads/private/*
+!uploads/.htaccess
+!uploads/private/.htaccess
+*.log
+.DS_Store

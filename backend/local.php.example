@@ -1,0 +1,7 @@
+<?php
+// Copy this file to backend/local.php and change settings to match your XAMPP MySQL.
+define('DB_HOST', '127.0.0.1');
+define('DB_PORT', '3306');   // Change to '3307' if your XAMPP MySQL uses port 3307
+define('DB_NAME', 'car_rental');
+define('DB_USER', 'root');
+define('DB_PASS', '');       // Leave empty for default XAMPP, or enter your MySQL password
